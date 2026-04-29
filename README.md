@@ -1,0 +1,2 @@
+# Tugas-informatika-
+Membuat koding
